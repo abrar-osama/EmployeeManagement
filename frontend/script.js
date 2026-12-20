@@ -1,5 +1,4 @@
-
-const API_URL = "http://127.0.0.1:8000/employees";
+const API_URL = "https://employee-management-api-ugvj.onrender.com/employees";
 
 const employeeForm = document.getElementById("employeeForm");
 const employeesList = document.getElementById("employeesList");
